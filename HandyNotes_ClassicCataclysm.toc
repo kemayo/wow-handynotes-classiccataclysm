@@ -1,4 +1,4 @@
-## Interface: 120105, 50504, 30405, 20506, 11509
+## Interface: 120107, 50504, 30405, 20506, 11509
 ## Title: HandyNotes: Classic and Cataclysm
 ## Notes: Where are the hidden treasures in the pre-and-post Cataclysm Classic zones?
 ## Author: Kemayo
